@@ -26,4 +26,4 @@ userProfile[4][3] = "Wildlife observation"
 
 
 // Task 4: Display the Updated Profile. 
-console.log(userProfile)
+console.log(userProfile);
